@@ -42,11 +42,26 @@ uv run scripts/forge.py run --prompt "银发猫耳少女，白色卫衣"
 
 ## 作为 skill 安装
 
+### 让 agent 自己装（推荐）
+
+把下面这段话原样发给 Claude Code / Codex 等 agent：
+
+```text
+请帮我安装 live2d-skill：https://github.com/FlowerMaster/live2d-skill
+1. 把仓库 clone 到你的 skills 目录（Claude Code 用 ~/.claude/skills/live2d-skill，Codex 用 ~/.codex/skills/live2d-skill；已存在就 git pull 更新）。
+2. 检查 uv 是否可用（uv --version），没有就告诉我安装命令，不要自己用 sudo。
+3. 检查环境变量 GEMINI_API_KEY 是否已设置，只回答“有”或“没有”，不要打印它的值，也不要让我把 key 发给你；没有的话告诉我在终端里怎么 export。
+4. 运行离线自测 uv run <skill目录>/tests/synthetic_selftest.py（不花 API 额度），把结果告诉我。
+5. 读一遍 SKILL.md，用一句话告诉我之后怎么用。
+```
+
+### 手动安装
+
 ```bash
 git clone https://github.com/FlowerMaster/live2d-skill ~/.claude/skills/live2d-skill
 ```
 
-之后在对话里直接提需求即可，其余步骤由 agent 按 [SKILL.md](SKILL.md) 完成。
+装好后在对话里直接说“把这张图做成 Live2D”即可，其余步骤由 agent 按 [SKILL.md](SKILL.md) 完成。
 
 ## 环境要求
 
