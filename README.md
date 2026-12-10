@@ -1,4 +1,4 @@
-# live2d-skill
+↑ ↓ # live2d-skill
 
 一张图，或者一句话，几分钟后浏览器里就有一个会转头、眨眼、张嘴、头发飘动的二次元角色。
 
@@ -9,7 +9,7 @@ https://github.com/user-attachments/assets/dd0cb91f-dba7-4943-9b55-a5aa3e496682
   &nbsp;&nbsp;
   <img src="assets/cover.jpg" width="360" alt="一张图，直出 Live2D">
 </p>
-<p align="center">上：演示视频（22 秒）　下：浏览器舞台实时效果</p>
+<p align="center">上：演示视频（22 秒）　下：浏览器舞台实时效果（动图）</p>
 
 ## 效果
 
