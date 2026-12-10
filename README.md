@@ -2,6 +2,21 @@
 
 一张图，或者一句话，几分钟后浏览器里就有一个会转头、眨眼、张嘴、头发飘动的二次元角色。
 
+<p align="center">
+  <a href="assets/demo.mp4"><img src="assets/cover.jpg" width="360" alt="演示视频封面，点击观看"></a>
+  &nbsp;&nbsp;
+  <img src="assets/stage.gif" width="360" alt="浏览器舞台里会动的角色">
+</p>
+<p align="center">左：<a href="assets/demo.mp4">▶ 演示视频（22 秒）</a> · 右：浏览器舞台实时效果</p>
+
+## 效果
+
+只给一张角色设定图：
+
+<p align="center"><img src="assets/input.jpg" width="720" alt="输入：角色设定图"></p>
+
+一条命令后，得到上面那个能转头、眨眼、头发随动的角色，可以直接在浏览器里播放。
+
 ## 为什么好用：配置极简
 
 - **只要一个 `GEMINI_API_KEY`**：不要显卡，不装 Cubism，不配编译工具链。
