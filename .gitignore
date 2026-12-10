@@ -1,0 +1,7 @@
+live2d_out/
+tests/_out/
+__pycache__/
+.DS_Store
+.pytest_cache/
+.claude/
+references/引擎设计/

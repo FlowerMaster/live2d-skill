@@ -1,0 +1,19 @@
+<!doctype html>
+<!-- Copyright (c) 2026 live2d-skill contributors. SPDX-License-Identifier: MIT -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live2D Stage</title>
+  <style>
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    #error { position: absolute; inset: 0 auto auto 0; margin: 1rem; font: 1rem system-ui; }
+  </style>
+</head>
+<body>
+  <canvas id="stage" aria-label="Live2D stage"></canvas>
+  <p id="error" role="alert" hidden></p>
+  <script type="module" src="./stage.js"></script>
+</body>
+</html>
